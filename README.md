@@ -3,10 +3,10 @@
 In development, not yet public:
 
 - **Minerva** — a self-custodial EVM smart wallet for iOS.
-- **Glaux** — a smart account with the same address on every EVM chain and no seed phrase.
 
 Public:
 
+- [glaux](https://github.com/bernalli/glaux) — a 2-of-3 EVM multisig account with the same address across networks, no seed phrase, and a dormant SLH-DSA post-quantum reserve (v0.1.0, unaudited, testnets only).
 - [TopNV](https://github.com/bernalli/TopNV) — blends the MacBook notch into a black menu bar and rounds the display corners.
 - [monoPods](https://github.com/bernalli/monoPods) — a macOS app that switches audio to mono with one AirPod in and back to stereo with two.
 - [parcel-tracker-bot](https://github.com/bernalli/parcel-tracker-bot) — tracks parcels through Telegram.
