@@ -4,7 +4,7 @@ Independent developer focused on self-custodial cryptography, offline-verifiable
 
 ## Main projects
 
-- **[glaux](https://github.com/bernalli/glaux)** (`v0.3.0`, unaudited, testnets only) — A 2-of-3 or 2-of-4 EVM smart account with the same `CREATE2` address across networks, no seed phrase, and a dormant FIPS 205 `SLH-DSA-SHA2-128s` post-quantum reserve (`2,058`-byte standalone verifier and chain-agnostic `MIGRA`). Ships with an independent Python oracle and full specification.
+- **[glaux](https://github.com/glaux-eth/glaux)** ([`@glaux-eth`](https://github.com/glaux-eth) · `v0.4.0`, unaudited, testnets only) — A 2-of-3 or 2-of-4 EVM smart account with the same `CREATE2` address across networks, no seed phrase, and a dormant FIPS 205 `SLH-DSA-SHA2-128s` post-quantum reserve (`2,058`-byte standalone verifier and chain-agnostic `MIGRA`). Deployed as a testnet candidate on Arbitrum Sepolia, Base Sepolia, and Ethereum Sepolia, with a TypeScript SDK (`@glaux-eth/sdk`), independent recovery tooling, Python oracle, and full specification.
 - **[attest](https://github.com/bernalli/attest)** (`v0.9.8`, experimental, unaudited) — Cryptographic proof-of-purchase format with a Python reference implementation (`attest-receipts`), independent TypeScript verifier (`attest-verifier`), and [browser verifier](https://attest-receipts.org/): merchants sign receipts into self-contained files that buyers keep with issuer key material and anyone can verify offline, even after the store closes.
 
 ## In development (not yet public)
